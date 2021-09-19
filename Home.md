@@ -4,7 +4,7 @@
 
 ## [Code Documentation](https://github.com/Graunarmin/IslandExplorer/wiki/Code-Documentation)
 
-## [Assets]()
+## [Assets](https://github.com/Graunarmin/IslandExplorer/wiki/Assets)
 
 ## [Art]()
 
